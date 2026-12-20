@@ -1,0 +1,3 @@
+,inicial,tras_apertura,tras_cierre,tras_relleno,descarte_borde,descarte_tamano,validos,umbral_otsu,bloque,C
+M1_Otsu,125.0,101.0,97.0,97.0,6.0,43.0,48.0,127.0,,
+M2_Adaptativo,126.0,99.0,98.0,98.0,6.0,44.0,48.0,,151.0,35.0

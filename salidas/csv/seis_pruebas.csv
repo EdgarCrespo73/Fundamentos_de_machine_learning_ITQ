@@ -1,0 +1,7 @@
+muestra,factor,validos,alargados,alargados_pct,cobertura_pct,revisar
+A,0.8,48,9,18.75,9.387,No
+A,1.0,48,9,18.75,9.391,No
+A,1.2,48,9,18.75,9.409,No
+B,0.8,48,37,77.08,8.842,Sí
+B,1.0,48,37,77.08,8.854,Sí
+B,1.2,48,37,77.08,8.831,Sí
